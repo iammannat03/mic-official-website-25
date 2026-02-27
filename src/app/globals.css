@@ -1,4 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -165,3 +167,22 @@ body {
             0px calc(100% - 8px)
           );
  }
+
+.Animated-Logo {
+  width: 56px;
+  height: 56px;
+  /* Static container: no glow, no float */
+  filter: none;
+  animation: none;
+  cursor: pointer;
+}
+
+.Animated-Logo .icon-inner {
+  transform: translate(0, 0);
+  transition: transform 0.18s ease-out;
+}
+
+.Animated-Logo:hover .icon-inner {
+  /* Move only inner coloured square + glyph slightly down-right */
+  transform: translate(4px, 4px);
+}
